@@ -1,0 +1,24 @@
+[
+	{
+		"id": "img-1",
+		"src": "/globe.svg",
+		"alt": "Volunteers packing food"
+	},
+	{
+		"id": "img-2",
+		"src": "/window.svg",
+		"alt": "Distribution at community center"
+	},
+	{
+		"id": "img-3",
+		"src": "/file.svg",
+		"alt": "Children receiving supplies"
+	},
+	{
+		"id": "img-4",
+		"src": "/vercel.svg",
+		"alt": "Team group photo"
+	}
+]
+
+

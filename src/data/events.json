@@ -1,0 +1,28 @@
+[
+	{
+		"id": "food-drive-dec",
+		"title": "Community Food Drive",
+		"date": "2025-12-05",
+		"location": "City Central Park",
+		"image": "/globe.svg",
+		"description": "Join us to distribute food kits to families in need."
+	},
+	{
+		"id": "clothes-donation-nov",
+		"title": "Clothes Donation Camp",
+		"date": "2025-11-20",
+		"location": "Community Hall",
+		"image": "/window.svg",
+		"description": "Collecting warm clothes for winter distribution."
+	},
+	{
+		"id": "plantation-drive-oct",
+		"title": "Plantation Drive",
+		"date": "2025-10-15",
+		"location": "Riverside Park",
+		"image": "/globe.svg",
+		"description": "Join us to plant saplings and grow urban green cover."
+	}
+]
+
+
